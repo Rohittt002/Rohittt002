@@ -2,9 +2,9 @@
 
 # Hi, I'm Rohit 👋
 
-### B.Tech CSE (AI & ML) Student | Aspiring AI/ML Engineer
+### Aspiring Data Analyst | B.Tech CSE (AI & ML) | Python | SQL | Microsoft Fabric
 
-I enjoy building practical applications and exploring Artificial Intelligence, Machine Learning, and full-stack development.
+Passionate about Data Analytics, transforming raw data into meaningful insights, and exploring AI-powered technologies.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/rohittt02/)
 [![GitHub](https://img.shields.io/badge/GitHub-Rohittt002-181717?logo=github)](https://github.com/Rohittt002)
@@ -15,96 +15,133 @@ I enjoy building practical applications and exploring Artificial Intelligence, M
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering (AI & ML)** — expected 2027.
-- 🤖 Interested in **Artificial Intelligence, Machine Learning, and AI-powered applications**.
-- 💻 Building projects with Python and modern web technologies.
-- 🌱 Continuously learning through hands-on projects and technical certifications.
-- 🤝 Open to learning opportunities, collaboration, and entry-level opportunities in technology.
+- 🎓 B.Tech CSE (AI & ML), Expected 2027.
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 🐍 Learning Python and SQL for Data Analysis.
+- 📈 Exploring Microsoft Fabric and Tableau.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🏅 Microsoft Certified: Fabric Data Engineer Associate.
+- 🌱 Learning through hands-on projects and certifications.
+- 🤝 Open to internships and entry-level opportunities.
 
-## 🛠️ Tech Stack
+---
 
-### Languages
+## 📊 Data Analytics Skills
+
+### Data Analysis & Visualization
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-742774?style=for-the-badge&logo=microsoftfabric&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+
+### Programming Languages
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Frameworks & Tools
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+### AI & Machine Learning
 
-### Databases & AI
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Google AI](https://img.shields.io/badge/Google_GenAI-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-4B8BBE?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
+
+### Development & Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+---
+
+## 🏅 Certifications & Achievements
+
+### Data Analytics & Microsoft
+
+- 🏆 Microsoft Certified: Fabric Data Engineer Associate (DP-700) — Microsoft | November 2026
+- 📊 Data Analytics Job Simulation — Deloitte / Forage | November 2026
+- 🗄️ Introduction to SQL — DataCamp | April 2026
+
+### Programming & Artificial Intelligence
+
+- 🥇 Software Programmer – Python (Gold Assessment, 79%) — NASSCOM | November 2026
+- 🤖 Large Language Models (LLMs) Concepts — DataCamp | April 2026
+- 💻 Claude Code in Action — Claude Academy | November 2026
+
+### Other Certifications
+
+- ⚡ Energy Literacy Training — Energy Swaraj Foundation | January 2025
+- 🇮🇳 Vande Mataram – 150 Years Quiz — Ministry of Culture / MyGov
+
+---
 
 ## 🚀 Featured Projects
 
-### 1. HireXHub — AI-Powered Recruitment Platform
-A recruitment and job portal project designed to support job matching and streamline the hiring process.
+### 1. Edulense — AI-Powered Learning Platform
 
-**Highlights**
-- Job matching and resume scoring features.
-- User authentication and dashboards.
-- Job application workflows.
+An AI-assisted educational platform designed to improve student learning and productivity.
 
-**Technologies:** Python, Django, HTML5, CSS3, JavaScript, Bootstrap 5, SQLite.
-
-[![View Repository](https://img.shields.io/badge/View_Repository-GitHub-181717?logo=github)](https://github.com/Rohittt002/HireXHub.com)
-
-### 2. Edulense — AI-Powered Learning Platform
-A collaborative project focused on AI-assisted learning and student productivity.
-
-**Highlights**
-- AI learning assistance and quizzes.
+**Key Features:**
+- AI-powered learning assistance.
+- Interactive quizzes.
 - Learning progress tracking.
-- Document highlighting and note-taking.
+- Document highlighting and bookmarks.
 
 **Technologies:** React.js, Node.js, Express.js, MongoDB, Google GenAI, NLP.
 
-[![View Repository](https://img.shields.io/badge/View_Repository-GitHub-181717?logo=github)](https://github.com/KaranXNandkishore01/Edulense_web)
+[![GitHub](https://img.shields.io/badge/View_Project-GitHub-181717?logo=github)](https://github.com/KaranXNandkishore01/Edulense_web)
 
-## 🏅 Certifications
+### 2. HireXHub — Recruitment Platform
 
-- **Microsoft DP-700** — Microsoft Fabric Data Engineer certification exam.
+A recruitment and job portal project designed to streamline the hiring process.
 
-## 📊 GitHub Stats
+**Key Features:**
+- Job matching and resume scoring.
+- User authentication.
+- Job application workflows.
+- User dashboards.
+
+**Technologies:** Python, Django, HTML, CSS, JavaScript, Bootstrap, SQLite.
+
+[![GitHub](https://img.shields.io/badge/View_Project-GitHub-181717?logo=github)](https://github.com/Rohittt002/HireXHub.com)
+
+---
+
+## 📚 Currently Learning
+
+- Advanced SQL Queries
+- Python for Data Analysis
+- Data Cleaning and Data Manipulation
+- Tableau Data Visualization
+- Microsoft Fabric
+- Exploratory Data Analysis (EDA)
+- Business Intelligence
+
+---
+
+## 📈 GitHub Statistics
 
 <div align="center">
 
-![Rohit's GitHub stats](https://github-readme-stats.vercel.app/api?username=Rohittt002&show_icons=true&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rohittt002&show_icons=true&hide_border=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohittt002&layout=compact&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohittt002&layout=compact&hide_border=true&theme=tokyonight)
 
 </div>
 
+---
+
 ## 🤝 Connect With Me
 
-- **LinkedIn:** [linkedin.com/in/rohittt02](https://www.linkedin.com/in/rohittt02/)
-- **GitHub:** [github.com/Rohittt002](https://github.com/Rohittt002)
+- 💼 LinkedIn: [Rohit Lovevanshi](https://www.linkedin.com/in/rohittt02/)
+- 💻 GitHub: [Rohittt002](https://github.com/Rohittt002)
 
 ---
 
 <div align="center">
 
-_“Learning by building, improving by doing.”_
+### "Turning Data into Insights, and Ideas into Reality." 🚀
 
 </div>
-
-<!--
-**Rohittt002/Rohittt002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
